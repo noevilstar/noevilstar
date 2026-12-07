@@ -104,7 +104,7 @@ No Evil Star Studios is a one-person creative laboratory for mobile games, priva
     <td>
       <strong>Strange Company</strong><br />
       <sub>Venture / In development</sub><br />
-      A puzzle about finding four connections in a grid of sixteen clues. The first boards are all about music.<br />
+      A daily logic matching game where hidden ties bind the answers together. Part trivia, part logic.<br />
     </td>
   </tr>
   <tr>
