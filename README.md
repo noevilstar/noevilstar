@@ -100,11 +100,12 @@ No Evil Star Studios is a one-person creative laboratory for mobile games, priva
     </td>
   </tr>
   <tr>
-    <td width="128"><img src="https://noevilstar.studio/project-media/strange-company/cover.webp" width="112" alt="Strange Company preview" /></td>
+    <td width="128"><a href="https://noevilstar.studio/projects/strange-company"><img src="https://noevilstar.studio/project-media/strange-company/common-ground-dec-2026.webp" width="112" alt="Strange Company preview" /></a></td>
     <td>
-      <strong>Strange Company</strong><br />
-      <sub>Venture / In development</sub><br />
+      <strong><a href="https://noevilstar.studio/projects/strange-company">Strange Company</a></strong><br />
+      <sub>Venture / Live on the App Store and Google Play</sub><br />
       A daily logic matching game where hidden ties bind the answers together. Part trivia, part logic.<br />
+      <sub><a href="https://noevilstar.studio/projects/strange-company">Portfolio</a> / <a href="https://strangecompany.app">Play Strange Company</a> / <a href="https://apps.apple.com/us/app/strange-company/id6840845821">Download on the App Store</a></sub>
     </td>
   </tr>
   <tr>
