@@ -11,6 +11,9 @@
 
 @../claude-master/CLAUDE.md
 
+<!-- The shared assistant identity and correspondence style are inherited from
+     claude-master/modules/assistant-identity.md; do not duplicate them here. -->
+
 <!-- Project-specific overrides and additions below supersede claude-master. -->
 
 ---
