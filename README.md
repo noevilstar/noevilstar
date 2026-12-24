@@ -37,82 +37,110 @@ No Evil Star Studios is a one-person creative laboratory for mobile games, priva
 
 | Area | Current Work | Shape |
 | --- | --- | --- |
-| Mobile games | Riddles, city hunts, and story worlds | iOS, Android, web, Godot |
+| Mobile games | A daily logic puzzle, riddles, city hunts, and story worlds | iOS, Android, web, Godot |
 | Private finance | Studio budgeting and personal wealth | Plaid, Coinbase, reports |
 | Research workflows | Source-heavy vaults and subscription products | Content systems, forums, payments |
 | Integrations | Payments, hosting, cloud cost, monitoring, and AI services | APIs, ETL, reviewable automation |
 
-## Featured Projects
+## Newest Game
+
+<p align="center">
+  <a href="https://noevilstar.studio/projects/strange-company"><img src="https://noevilstar.studio/project-media/strange-company/wide-cover-dec-2026.webp" width="720" alt="Strange Company game art" /></a>
+</p>
+
+<p align="center">
+  <strong><a href="https://noevilstar.studio/projects/strange-company">Strange Company</a></strong><br />
+  <sub>Daily logic puzzle / Live on the App Store and Google Play</sub><br />
+  A daily logic matching game where hidden ties bind the answers together. Part trivia, part logic.<br />
+  <sub><a href="https://strangecompany.app">Play Strange Company</a> / <a href="https://apps.apple.com/us/app/strange-company/id6840845821">Download on the App Store</a> / <a href="https://play.google.com/store/apps/details/Strange_Company?id=strange.company.noevilstar.studio">Get it on Google Play</a> / <a href="https://noevilstar.studio/projects/strange-company">Portfolio</a></sub>
+</p>
+
+## Projects
+
+### Play now
 
 <table>
   <tr>
     <td width="128"><a href="https://noevilstar.studio/projects/halloway"><img src="https://noevilstar.studio/project-media/halloway/halloway-lantern-procession-wide-1500x500.webp" width="112" alt="Halloway preview" /></a></td>
     <td>
       <strong><a href="https://noevilstar.studio/projects/halloway">Halloway</a></strong><br />
-      <sub>Venture / Live on the App Store and Google Play</sub><br />
+      <sub>Riddle house / Live on the App Store and Google Play</sub><br />
       A live riddle house for iOS, Android, and web: three eerie wings, seventy-five locked doors, and one-word answers hiding behind every room.<br /><sub>Tech: FastAPI, Capacitor, StoreKit, Google Play Billing</sub><br />
-      <sub><a href="https://noevilstar.studio/projects/halloway">Portfolio</a> / <a href="https://halloway.noevilstar.studio">Play Halloway</a> / <a href="https://apps.apple.com/us/app/halloway/id6781112702?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6781112702">Download on the App Store</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="128"><a href="https://noevilstar.studio/projects/thamyris"><img src="https://noevilstar.studio/project-media/thamyris/thamyris-sunlit-apparition-banner-master-2048x768.webp" width="112" alt="Thamyris preview" /></a></td>
-    <td>
-      <strong><a href="https://noevilstar.studio/projects/thamyris">Thamyris</a></strong><br />
-      <sub>Venture / In development</sub><br />
-      A mythic, painterly journey about a wandering musician, a broken lyre, and the worlds below a cave.<br /><sub>Tech: Godot, GDScript, FastAPI, PostgreSQL</sub><br />
-      <sub><a href="https://noevilstar.studio/projects/thamyris">Portfolio</a> / <a href="https://thamyris.noevilstar.studio/">Visit Thamyris</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="128"><a href="https://noevilstar.studio/projects/fushigi-tallowgate"><img src="https://noevilstar.studio/static/project-media/fushigi-tallowgate/fushigi-tallowgate-hero.webp" width="112" alt="The Fushigi Bureau: Tallowgate preview" /></a></td>
-    <td>
-      <strong><a href="https://noevilstar.studio/projects/fushigi-tallowgate">The Fushigi Bureau: Tallowgate</a></strong><br />
-      <sub>Venture / Work in progress</sub><br />
-      A phone-first, first-person detective casebook built around evidence, suspects, and working theories across the city of Tallowgate.<br /><sub>Tech: FastAPI, Capacitor, Electron, PostgreSQL</sub><br />
-      <sub><a href="https://noevilstar.studio/projects/fushigi-tallowgate">Portfolio</a></sub>
+      <sub><a href="https://halloway.noevilstar.studio">Play Halloway</a> / <a href="https://apps.apple.com/us/app/halloway/id6781112702?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6781112702">Download on the App Store</a> / <a href="https://play.google.com/store/apps/details?id=halloway.noevilstar.studio">Get it on Google Play</a> / <a href="https://noevilstar.studio/projects/halloway">Portfolio</a></sub>
     </td>
   </tr>
   <tr>
     <td width="128"><a href="https://noevilstar.studio/projects/city-seekers"><img src="https://noevilstar.studio/project-media/city-seekers/feature-graphic-curiositters.webp" width="112" alt="City Seekers preview" /></a></td>
     <td>
       <strong><a href="https://noevilstar.studio/projects/city-seekers">City Seekers</a></strong><br />
-      <sub>Venture / Live on the App Store and Google Play</sub><br />
+      <sub>AR scavenger hunts / Live on the App Store and Google Play</sub><br />
       A live iOS and Android AR scavenger-hunt game that turns real walks into clue-led city adventures grounded in safe public places.<br /><sub>Tech: FastAPI, Capacitor, StoreKit, Google Play Billing</sub><br />
-      <sub><a href="https://noevilstar.studio/projects/city-seekers">Portfolio</a> / <a href="https://cityseekers.app">CitySeekers.app</a> / <a href="https://apps.apple.com/us/app/city-seekers/id6766160086?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6766160086">Download on the App Store</a></sub>
+      <sub><a href="https://cityseekers.app">CitySeekers.app</a> / <a href="https://apps.apple.com/us/app/city-seekers/id6766160086?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6766160086">Download on the App Store</a> / <a href="https://play.google.com/store/apps/details?id=cityseekers.app">Get it on Google Play</a> / <a href="https://noevilstar.studio/projects/city-seekers">Portfolio</a></sub>
+    </td>
+  </tr>
+</table>
+
+### Coming soon
+
+<table>
+  <tr>
+    <td width="128"><a href="https://noevilstar.studio/projects/thamyris"><img src="https://noevilstar.studio/project-media/thamyris/thamyris-sunlit-apparition-banner-master-2048x768.webp" width="112" alt="Thamyris preview" /></a></td>
+    <td>
+      <strong><a href="https://noevilstar.studio/projects/thamyris">Thamyris</a></strong><br />
+      <sub>Musical journey</sub><br />
+      A mythic, painterly journey about a wandering musician, a broken lyre, and the worlds below a cave.<br /><sub>Tech: Godot, GDScript, FastAPI, PostgreSQL</sub><br />
+      <sub><a href="https://thamyris.noevilstar.studio/">Visit Thamyris</a> / <a href="https://noevilstar.studio/projects/thamyris">Portfolio</a></sub>
+    </td>
+  </tr>
+</table>
+
+### In development
+
+<table>
+  <tr>
+    <td width="128"><a href="https://noevilstar.studio/projects/fushigi-tallowgate"><img src="https://noevilstar.studio/static/project-media/fushigi-tallowgate/fushigi-tallowgate-hero.webp" width="112" alt="The Fushigi Bureau preview" /></a></td>
+    <td>
+      <strong><a href="https://noevilstar.studio/projects/fushigi-tallowgate">The Fushigi Bureau</a></strong><br />
+      <sub>Illustrated detective story</sub><br />
+      An interactive illustrated detective story about a detective&#x27;s first day at the Bureau, and the mysterious letter that may be the first investigation.<br /><sub>Tech: FastAPI, Capacitor, Electron, PostgreSQL</sub><br />
+      <sub><a href="https://noevilstar.studio/projects/fushigi-tallowgate">Portfolio</a></sub>
     </td>
   </tr>
   <tr>
     <td width="128"><a href="https://noevilstar.studio/projects/echoes-of-the-mesa"><img src="https://noevilstar.studio/project-media/echoes-of-the-mesa/web-hero-1920x600.webp" width="112" alt="Echoes of the Mesa preview" /></a></td>
     <td>
       <strong><a href="https://noevilstar.studio/projects/echoes-of-the-mesa">Echoes of the Mesa</a></strong><br />
-      <sub>Venture / Spring 2027</sub><br />
+      <sub>Story RPG / 2027</sub><br />
       Story-driven RPG about a modern hiker pulled into Mesa Verde&#x27;s Puebloan world. It turns history, belonging, and choice into a structured playable journey.<br /><sub>Tech: Python, Pygame, Pygbag, Itch.io</sub><br />
       <sub><a href="https://noevilstar.studio/projects/echoes-of-the-mesa">Portfolio</a></sub>
     </td>
   </tr>
   <tr>
+    <td colspan="2">
+      <strong><a href="https://noevilstar.studio/projects/halloway#the-call">Halloway: The Call</a></strong><br />
+      <sub>Season two</sub><br />
+      The second season of Halloway. It is being written and built now.
+    </td>
+  </tr>
+</table>
+
+### In the background
+
+<table>
+  <tr>
     <td width="128"><a href="https://noevilstar.studio/projects/treasure-among-us"><img src="https://noevilstar.studio/project-media/treasure-among-us/social-card-1200x630.webp" width="112" alt="Treasure Among Us preview" /></a></td>
     <td>
       <strong><a href="https://noevilstar.studio/projects/treasure-among-us">Treasure Among Us</a></strong><br />
-      <sub>Venture / Live on the web and App Store</sub><br />
+      <sub>Research vault and service / Live on the web and App Store</sub><br />
       A live web and iOS research vault for armchair treasure hunters chasing poems, maps, sources, places, and very long rabbit holes.<br /><sub>Tech: Flask, PostgreSQL, Capacitor, StoreKit</sub><br />
-      <sub><a href="https://noevilstar.studio/projects/treasure-among-us">Portfolio</a> / <a href="https://treasureamongus.com">TreasureAmongUs.com</a> / <a href="https://apps.apple.com/us/app/treasure-among-us/id6786162098">Download on the App Store</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="128"><a href="https://noevilstar.studio/projects/strange-company"><img src="https://noevilstar.studio/project-media/strange-company/common-ground-dec-2026.webp" width="112" alt="Strange Company preview" /></a></td>
-    <td>
-      <strong><a href="https://noevilstar.studio/projects/strange-company">Strange Company</a></strong><br />
-      <sub>Venture / Live on the App Store and Google Play</sub><br />
-      A daily logic matching game where hidden ties bind the answers together. Part trivia, part logic.<br />
-      <sub><a href="https://noevilstar.studio/projects/strange-company">Portfolio</a> / <a href="https://strangecompany.app">Play Strange Company</a> / <a href="https://apps.apple.com/us/app/strange-company/id6840845821">Download on the App Store</a></sub>
+      <sub><a href="https://treasureamongus.com">TreasureAmongUs.com</a> / <a href="https://apps.apple.com/us/app/treasure-among-us/id6786162098">Download on the App Store</a> / <a href="https://noevilstar.studio/projects/treasure-among-us">Portfolio</a></sub>
     </td>
   </tr>
   <tr>
     <td width="128"><a href="https://noevilstar.studio/projects/budgy"><img src="https://noevilstar.studio/project-media/budgy/og-card.webp" width="112" alt="Budgy preview" /></a></td>
     <td>
       <strong><a href="https://noevilstar.studio/projects/budgy">Budgy</a></strong><br />
-      <sub>Private ops / Private · active</sub><br />
+      <sub>Budget and wealth app / Private · active</sub><br />
       A private enterprise budget and wealth-management app for tracing studio spend, recurring costs, financial sources, and personal net worth in one protected system.<br /><sub>Tech: FastAPI, SQLAlchemy, PostgreSQL, HTMX</sub><br />
       <sub><a href="https://noevilstar.studio/projects/budgy">Portfolio</a></sub>
     </td>
