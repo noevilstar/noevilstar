@@ -190,7 +190,6 @@ Alongside the studio work, I operate in a more traditional data-engineering lane
 Project status, release labels, and images in this README are generated from the same portfolio data that feeds the public site.
 
 <p align="center">
-  <a href="https://github.com/noevilstar/no-evil-llc"><img alt="Portfolio data last commit" src="https://img.shields.io/github/last-commit/noevilstar/no-evil-llc/master?label=portfolio-data&style=flat-square" /></a>
   <a href="https://github.com/noevilstar/noevilstar"><img alt="Profile README last commit" src="https://img.shields.io/github/last-commit/noevilstar/noevilstar/master?label=profile-readme&style=flat-square" /></a>
   <img alt="GitHub followers" src="https://img.shields.io/github/followers/noevilstar?label=Followers&style=flat-square" />
 </p>
