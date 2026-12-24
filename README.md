@@ -74,7 +74,7 @@ No Evil Star Studios is a one-person creative laboratory for mobile games, priva
     <td>
       <strong><a href="https://noevilstar.studio/projects/city-seekers">City Seekers</a></strong><br />
       <sub>AR scavenger hunts / Live on the App Store and Google Play</sub><br />
-      A live iOS and Android AR scavenger-hunt game that turns real walks into clue-led city adventures grounded in safe public places.<br /><sub>Tech: FastAPI, Capacitor, StoreKit, Google Play Billing</sub><br />
+      Scavenger hunts through real streets and parks. Solve a clue, follow the AR compass, find the spot. Play it in and around Denver, Colorado.<br /><sub>Tech: FastAPI, Capacitor, StoreKit, Google Play Billing</sub><br />
       <sub><a href="https://cityseekers.app">CitySeekers.app</a> / <a href="https://apps.apple.com/us/app/city-seekers/id6766160086?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6766160086">Download on the App Store</a> / <a href="https://play.google.com/store/apps/details?id=cityseekers.app">Get it on Google Play</a> / <a href="https://noevilstar.studio/projects/city-seekers">Portfolio</a></sub>
     </td>
   </tr>
